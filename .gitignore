@@ -1,0 +1,22 @@
+# --- Archivos Compilados (Basura) ---
+*.class
+*.log
+*.ctxt
+*.mtj.tmp/
+
+# --- Carpetas de Compilación ---
+out/
+bin/
+build/
+target/
+
+# --- Archivos de Sistema ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Archivos de IntelliJ (Opcional, pero recomendado ignorar) ---
+.idea/
+*.iml
+*.iws
+*.ipr
